@@ -1,0 +1,3 @@
+Ini adalah baris pertama dari file1.
+Baris kedua file1 berisi teks tambahan.
+Baris ketiga sebagai penutup file1.

@@ -1,0 +1,3 @@
+Halo, ini baris pertama dari file2.
+Baris kedua file2 melengkapi data teks.
+Baris ketiga adalah akhir dari file2.
